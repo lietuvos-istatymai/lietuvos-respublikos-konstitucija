@@ -1,0 +1,5 @@
+## 77 straipsnis
+
+Respublikos Prezidentas yra valstybės vadovas.
+
+Jis atstovauja Lietuvos valstybei ir daro visa, kas jam pavesta Konstitucijos ir įstatymų.

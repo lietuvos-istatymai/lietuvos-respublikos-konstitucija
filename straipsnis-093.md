@@ -1,0 +1,3 @@
+## 93 straipsnis
+
+Pradėdami eiti savo pareigas, Ministras Pirmininkas ir ministrai Seime prisiekia būti ištikimi Lietuvos Respublikai, laikytis Konstitucijos ir įstatymų. Priesaikos tekstą nustato Vyriausybės įstatymas.

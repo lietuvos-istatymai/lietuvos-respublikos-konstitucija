@@ -1,0 +1,5 @@
+## 96 straipsnis
+
+Lietuvos Respublikos Vyriausybė solidariai atsako Seimui už bendrą Vyriausybės veiklą.
+
+Ministrai, vadovaudami jiems pavestoms valdymo sritims, atsakingi Seimui, Respublikos Prezidentui ir tiesiogiai pavaldūs Ministrui Pirmininkui.

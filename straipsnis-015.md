@@ -1,0 +1,7 @@
+## 15 straipsnis
+
+Valstybės vėliavos spalvos – geltona, žalia, raudona.
+
+Valstybės herbas – baltas Vytis raudoname lauke.
+
+Valstybės herbą, vėliavą ir jų naudojimą nustato įstatymai.

@@ -1,0 +1,3 @@
+## 57 straipsnis
+
+Eiliniai Seimo rinkimai rengiami ne anksčiau kaip prieš du mėnesius ir ne vėliau kaip prieš mėnesį iki pasibaigiant Seimo narių įgaliojimams.

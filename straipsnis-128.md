@@ -1,0 +1,5 @@
+## 128 straipsnis
+
+Sprendimus dėl valstybinės paskolos ir valstybės kitų esminių turtinių įsipareigojimų priima Seimas Vyriausybės siūlymu.
+
+Valstybinio turto valdymo, naudojimo ir disponavimo tvarką nustato įstatymas.

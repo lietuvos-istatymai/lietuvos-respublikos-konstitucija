@@ -1,0 +1,3 @@
+## 14 straipsnis
+
+Valstybinė kalba – lietuvių kalba.

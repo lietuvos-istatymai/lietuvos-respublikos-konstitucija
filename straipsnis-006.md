@@ -1,0 +1,5 @@
+## 6 straipsnis
+
+Konstitucija yra vientisas ir tiesiogiai taikomas aktas.
+
+Kiekvienas savo teises gali ginti remdamasis Konstitucija.

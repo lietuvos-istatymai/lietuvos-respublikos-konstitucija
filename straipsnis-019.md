@@ -1,0 +1,3 @@
+## 19 straipsnis
+
+Žmogaus teisę į gyvybę saugo įstatymas.

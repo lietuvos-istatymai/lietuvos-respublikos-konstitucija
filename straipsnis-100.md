@@ -1,0 +1,3 @@
+## 100 straipsnis
+
+Ministras Pirmininkas ir ministrai negali būti patraukti baudžiamojon atsakomybėn, suimti, negali būti kitaip suvaržyta jų laisvė be išankstinio Seimo sutikimo, o tarp Seimo sesijų – be išankstinio Respublikos Prezidento sutikimo.

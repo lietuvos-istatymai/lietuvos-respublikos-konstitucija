@@ -1,0 +1,3 @@
+## 8 straipsnis
+
+Valstybinės valdžios ar jos institucijos užgrobimas smurtu laikomi antikonstituciniais veiksmais, yra neteisėti ir negalioja.

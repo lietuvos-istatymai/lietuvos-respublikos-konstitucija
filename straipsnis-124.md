@@ -1,0 +1,3 @@
+## 124 straipsnis
+
+Savivaldybių tarybų, jų vykdomųjų organų bei jų pareigūnų aktai ar veiksmai, pažeidžiantys piliečių ir organizacijų teises, gali būti skundžiami teisme.

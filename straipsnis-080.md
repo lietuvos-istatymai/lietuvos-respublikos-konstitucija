@@ -1,0 +1,3 @@
+## 80 straipsnis
+
+Respublikos Prezidento eiliniai rinkimai vykdomi paskutinį sekmadienį likus dviem mėnesiams iki Respublikos Prezidento kadencijos pabaigos.

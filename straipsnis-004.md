@@ -1,0 +1,3 @@
+## 4 straipsnis
+
+Aukščiausią suverenią galią Tauta vykdo tiesiogiai ar per demokratiškai išrinktus savo atstovus.

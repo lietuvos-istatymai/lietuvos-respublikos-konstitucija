@@ -1,0 +1,3 @@
+## 11 straipsnis
+
+Lietuvos valstybės teritorijos administracinius vienetus ir jų ribas nustato įstatymas.

@@ -1,0 +1,3 @@
+## 2 straipsnis
+
+Lietuvos valstybę kuria Tauta. Suverenitetas priklauso Tautai.

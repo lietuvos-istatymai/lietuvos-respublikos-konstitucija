@@ -1,0 +1,5 @@
+## 30 straipsnis
+
+Asmuo, kurio konstitucinės teisės ar laisvės pažeidžiamos, turi teisę kreiptis į teismą.
+
+Asmeniui padarytos materialinės ir moralinės žalos atlyginimą nustato įstatymas.

@@ -1,0 +1,7 @@
+## 7 straipsnis
+
+Negalioja joks įstatymas ar kitas aktas priešingas Konstitucijai.
+
+Galioja tik paskelbti įstatymai.
+
+Įstatymo nežinojimas neatleidžia nuo atsakomybės.

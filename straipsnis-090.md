@@ -1,0 +1,3 @@
+## 90 straipsnis
+
+Respublikos Prezidentas turi rezidenciją. Respublikos Prezidento ir jo rezidencijos finansavimą nustato įstatymas.

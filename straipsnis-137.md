@@ -1,0 +1,3 @@
+## 137 straipsnis
+
+Lietuvos Respublikos teritorijoje negali būti masinio naikinimo ginklų ir užsienio valstybių karinių bazių.

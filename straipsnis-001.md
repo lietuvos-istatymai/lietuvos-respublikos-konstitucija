@@ -1,0 +1,3 @@
+## 1 straipsnis
+
+Lietuvos valstybė yra nepriklausoma demokratinė respublika.

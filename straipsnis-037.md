@@ -1,0 +1,3 @@
+## 37 straipsnis
+
+Piliečiai, priklausantys tautinėms bendrijoms, turi teisę puoselėti savo kalbą, kultūrą ir papročius.

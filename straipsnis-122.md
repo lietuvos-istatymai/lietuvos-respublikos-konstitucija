@@ -1,0 +1,3 @@
+## 122 straipsnis
+
+Savivaldybių tarybos dėl jų teisių pažeidimo turi teisę kreiptis į teismą.

@@ -1,0 +1,9 @@
+## 109 straipsnis
+
+Teisingumą Lietuvos Respublikoje vykdo tik teismai.
+
+Teisėjas ir teismai, vykdydami teisingumą, yra nepriklausomi.
+
+Teisėjai, nagrinėdami bylas, klauso tik įstatymo.
+
+Teismas priima sprendimus Lietuvos Respublikos vardu.

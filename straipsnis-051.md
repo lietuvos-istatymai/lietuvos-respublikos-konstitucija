@@ -1,0 +1,5 @@
+## 51 straipsnis
+
+Darbuotojai, gindami savo ekonominius ir socialinius interesus, turi teisę streikuoti.
+
+Šios teisės apribojimus, įgyvendinimo sąlygas ir tvarką nustato įstatymas.

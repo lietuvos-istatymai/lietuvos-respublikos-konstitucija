@@ -1,0 +1,3 @@
+## 136 straipsnis
+
+Lietuvos Respublika dalyvauja tarptautinėse organizacijose, jeigu tai neprieštarauja Valstybės interesams ir jos nepriklausomybei.

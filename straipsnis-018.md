@@ -1,0 +1,3 @@
+## 18 straipsnis
+
+Žmogaus teisės ir laisvės yra prigimtinės.

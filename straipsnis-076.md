@@ -1,0 +1,3 @@
+## 76 straipsnis
+
+Seimo struktūrą ir darbo tvarką nustato Seimo statutas. Seimo statutas turi įstatymo galią.

@@ -1,0 +1,3 @@
+## 151 straipsnis
+
+Ši Lietuvos Respublikos Konstitucija įsigalioja kitą dieną po referendumo rezultatų oficialaus paskelbimo ir su sąlyga, jeigu referendume jai pritars daugiau kaip pusė visų Lietuvos Respublikos piliečių, turinčių rinkimų teisę.

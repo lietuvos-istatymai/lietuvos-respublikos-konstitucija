@@ -1,0 +1,7 @@
+## 139 straipsnis
+
+Lietuvos valstybės gynimas nuo užsienio ginkluoto užpuolimo – kiekvieno Lietuvos Respublikos piliečio teisė ir pareiga.
+
+Įstatymo nustatyta tvarka Lietuvos Respublikos piliečiai privalo atlikti karo ar alternatyviąją krašto apsaugos tarnybą.
+
+Krašto apsaugos organizavimą nustato įstatymai.

@@ -1,0 +1,5 @@
+## 13 straipsnis
+
+Lietuvos valstybė globoja savo piliečius užsienyje.
+
+Draudžiama išduoti Lietuvos Respublikos pilietį kitai valstybei, jeigu Lietuvos Respublikos tarptautinė sutartis nenustato kitaip.

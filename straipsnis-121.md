@@ -1,0 +1,5 @@
+## 121 straipsnis
+
+Savivaldybės sudaro ir tvirtina savo biudžetą.
+
+Savivaldybių tarybos turi teisę įstatymo numatytose ribose ir tvarka nustatyti vietines rinkliavas, savo biudžeto sąskaita savivaldybių tarybos gali numatyti mokesčių bei rinkliavų lengvatas.

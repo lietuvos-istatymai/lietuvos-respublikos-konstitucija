@@ -1,0 +1,3 @@
+## 17 straipsnis
+
+Lietuvos valstybės sostinė yra Vilniaus miestas – ilgaamžė istorinė Lietuvos sostinė.

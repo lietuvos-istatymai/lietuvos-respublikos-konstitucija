@@ -1,0 +1,7 @@
+## 5 straipsnis
+
+Valstybės valdžią Lietuvoje vykdo Seimas, Respublikos Prezidentas ir Vyriausybė, Teismas.
+
+Valdžios galias riboja Konstitucija.
+
+Valdžios įstaigos tarnauja žmonėms.

@@ -1,0 +1,3 @@
+## 52 straipsnis
+
+Valstybė laiduoja piliečių teisę gauti senatvės ir invalidumo pensijas, socialinę paramą nedarbo, ligos, našlystės, maitintojo netekimo ir kitais įstatymų numatytais atvejais.

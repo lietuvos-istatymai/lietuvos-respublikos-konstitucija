@@ -1,0 +1,3 @@
+## 16 straipsnis
+
+Valstybės himnas – Vinco Kudirkos „Tautiška giesmė“.

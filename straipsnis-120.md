@@ -1,0 +1,5 @@
+## 120 straipsnis
+
+Valstybė remia savivaldybes.
+
+Savivaldybės pagal Konstitucijos bei įstatymų apibrėžtą kompetenciją veikia laisvai ir savarankiškai.

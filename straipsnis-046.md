@@ -1,0 +1,11 @@
+## 46 straipsnis
+
+Lietuvos ūkis grindžiamas privačios nuosavybės teise, asmens ūkinės veiklos laisve ir iniciatyva.
+
+Valstybė remia visuomenei naudingas ūkines pastangas ir iniciatyvą.
+
+Valstybė reguliuoja ūkinę veiklą taip, kad ji tarnautų bendrai tautos gerovei.
+
+Įstatymas draudžia monopolizuoti gamybą ir rinką, saugo sąžiningos konkurencijos laisvę.
+
+Valstybė gina vartotojo interesus.

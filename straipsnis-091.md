@@ -1,0 +1,3 @@
+## 91 straipsnis
+
+Lietuvos Respublikos Vyriausybę sudaro Ministras Pirmininkas ir ministrai.
