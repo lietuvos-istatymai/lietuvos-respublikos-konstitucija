@@ -16,4 +16,4 @@ LIETUVIŲ TAUTA
 
 atgimusios Lietuvos valstybės piliečių valia priima ir skelbia šią
 
-KONSTITUCIJĄ
+KONSTITUCIJA
