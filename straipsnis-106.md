@@ -6,6 +6,8 @@ Dėl Respublikos Prezidento aktų sutikimo su Konstitucija ir įstatymais į Kon
 
 Dėl Vyriausybės aktų sutikimo su Konstitucija ir įstatymais į Konstitucinį Teismą gali kreiptis ne mažiau kaip 1/5 visų Seimo narių, teismai, taip pat Respublikos Prezidentas.
 
+Kiekvienas asmuo turi teisę kreiptis į Konstitucinį Teismą dėl Konstitucijos 105 straipsnio pirmojoje ir antrojoje dalyse nurodytų aktų, jeigu jų pagrindu priimtas sprendimas pažeidė šio asmens konstitucines teises ar laisves ir šis asmuo išnaudojo visas teisinės gynybos priemones. Šios teisės įgyvendinimo tvarką nustato Konstitucinio Teismo įstatymas.
+
 Respublikos Prezidento teikimas Konstituciniam Teismui ar Seimo nutarimas ištirti, ar aktas sutinka su Konstitucija, sustabdo šio akto galiojimą.
 
 Prašyti Konstitucinio Teismo išvados gali Seimas, o dėl Seimo rinkimų ir tarptautinių sutarčių – ir Respublikos Prezidentas.
