@@ -24,7 +24,7 @@ Seimas:
 
 11) skiria ir atleidžia valstybės kontrolierių, Lietuvos banko valdybos pirmininką;
 
-12) skiria savivaldybių tarybų rinkimus;
+12) skiria savivaldybių tarybų ir savivaldybių merų rinkimus;
 
 13) sudaro Vyriausiąją rinkimų komisiją ir keičia jos sudėtį;
 

@@ -1,3 +1,3 @@
 ## 122 straipsnis
 
-Savivaldybių tarybos dėl jų teisių pažeidimo turi teisę kreiptis į teismą.
+Savivaldybių tarybos ir savivaldybių merai dėl jų teisių pažeidimo turi teisę kreiptis į teismą.
